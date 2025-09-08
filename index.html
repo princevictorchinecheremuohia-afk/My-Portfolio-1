@@ -24,7 +24,7 @@
       <h1>PORTFOLIO</h1>
 
       <nav>
-        <ul>
+        <ul class="main-menu">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#services">Services</a></li>
@@ -36,7 +36,7 @@
         </ul>
       </nav>
 
-      <div id="menu-bar">
+      <div class="menu-bar">
         <i class="fa fa-bars" aria-hidden="true"></i>
       </div>
     </header>
@@ -286,5 +286,13 @@
         <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
       </div>
     </div>
+
+    <script>
+      document
+        .querySelector(".menu-bar")
+        .addEventListener("click", () =>
+          document.querySelector(".main-menu").classList.toggle("show")
+        );
+    </script>
   </body>
 </html>
