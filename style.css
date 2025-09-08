@@ -590,7 +590,7 @@ body {
 
     /* -----------DISCOVER AND QUERY SECTION----------- */
     .dq {
-        margin: 3rem;
+        margin: 3rem 1rem;
     }
 
     .dq-container {
@@ -617,7 +617,7 @@ body {
 
     /* ----------------------SERVICE-1 SECTION--------- */
     .service-1 {
-        margin: 3rem;
+        margin: 3rem 1rem;
     }
 
     .service-1 h1 {
@@ -683,7 +683,7 @@ body {
 
     /* ---------------------CONTACT SECTION----------------- */
     .contact {
-        padding: 3rem;
+        padding: 3rem 1rem;
     }
 
     .contact-content {
@@ -702,7 +702,7 @@ body {
 
     /* ---------------------------FEEDBACK SECTION------------- */
     .feedback {
-        padding: 3rem;
+        padding: 3rem 1rem;
     }
 
     .feedback h1 {
@@ -711,7 +711,7 @@ body {
     }
 
     .feedback-grid {
-        margin-top: 3rem;
+        margin-top: 3rem 1rem;
         display: grid;
         grid-template-columns: repeat(1, 1fr);
     }
@@ -751,7 +751,7 @@ body {
     /* ----------------------SEND MESSAGE SECTION (SMS)---------------------- */
     .sms {
         margin: 3rem 0 0 0;
-        padding: 3rem;
+        padding: 3rem 1rem;
     }
 
     .sms-container {
